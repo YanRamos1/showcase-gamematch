@@ -26,6 +26,18 @@ guardar listas e achar uma turma interessada no mesmo jogo.
 - **Descrições traduzidas para português** por um modelo de linguagem local, em fila, sem travar a navegação.
 - **PWA** instalável e navegação pensada para celular (barra inferior e menu lateral).
 
+## Telas
+
+Capturas sem login: só catálogo público de jogos, sem dados de usuários.
+
+| Início | Catálogo |
+|---|---|
+| <img src="docs/prints/home.png" alt="Página inicial do GameMatch" width="480"/> | <img src="docs/prints/catalogo.png" alt="Catálogo de jogos com filtros" width="480"/> |
+
+| Ficha do jogo |
+|---|
+| <img src="docs/prints/jogo.png" alt="Ficha de um jogo com avaliação e links" width="480"/> |
+
 ## Arquitetura
 
 ```mermaid
